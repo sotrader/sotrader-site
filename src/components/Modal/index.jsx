@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Fragment, useEffect } from 'react';
 import ReactDOM from 'react-dom';
 import { Overlay, ModalContainer } from './styles';
 import { AiOutlineClose } from 'react-icons/ai';
@@ -37,7 +37,6 @@ export const Modal = ({
 
   return ReactDOM.createPortal(
     <Overlay
-      isOpen={isOpen}
       as={motion.div}
       animate={controls}
       variants={overlayVariants}
@@ -51,10 +50,10 @@ export const Modal = ({
         <div className='main-container'>
           <ul>
             {content?.map((text) => (
-              <>
+              <Fragment key={text}>
               <li>{text}</li>
               <hr/>
-              </>
+              </Fragment>
             ))}
           </ul>
           <p>Nossa TRADING COMPANY está habilitada para importação e exportação indireta.</p>

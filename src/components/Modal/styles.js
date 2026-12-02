@@ -9,7 +9,6 @@ export const Overlay = styled.div`
   right: 0;
   width: 100%;
   height: 100vh;
-  /* display: ${({ isOpen }) => isOpen ? 'flex' : 'none'}; */
   display: none;
   align-items: center;
   justify-content: center;
@@ -67,7 +66,6 @@ export const ModalContainer = styled.div`
     .main-container {
       overflow-y: scroll;
     }
-  }
 
   .close-icon {
     position: absolute;
