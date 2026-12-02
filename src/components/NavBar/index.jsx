@@ -23,6 +23,8 @@ function NavBar() {
                }>
                    Serviços</a></li>
                <hr/>
+               <li onClick={()=> setMode(false)}><a href='#mentoria'>Mentoria</a></li>
+               <hr/>
                <li onClick={()=> setMode(false)}><a href='#contato'>Contato</a></li>
             </ul>
         </nav>

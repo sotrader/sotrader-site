@@ -1,0 +1,317 @@
+$dark: #111B22;
+$darker: #0C141A;
+$darkest: #0A0F13;
+$green: #539237;
+$ink: #0C1317;
+$muted: #4E4E4E;
+$light-text: #CBCBCB;
+$line: #dcdcdc;
+
+.mentoria{
+    scroll-margin-top: 6rem;
+    color: $ink;
+    font-size: 1.05rem;
+    line-height: 1.6;
+
+    h2, h3{
+        line-height: 1.15;
+    }
+
+    h2{
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        margin-bottom: .75rem;
+    }
+
+    p{
+        margin: 0 0 1rem;
+        max-width: 62ch;
+    }
+
+    a{
+        color: inherit;
+    }
+
+    .mentoria-wrap{
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.25rem;
+    }
+
+    .mentoria-block{
+        padding: 4.5rem 0;
+    }
+
+    .mentoria-btn{
+        display: inline-block;
+        background: $green;
+        color: #fff;
+        font-weight: bold;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: .9rem;
+        padding: .95rem 1.6rem;
+        border: 1px solid $green;
+        transition: .2s ease-in-out;
+
+        &:hover{
+            filter: brightness(1.1);
+        }
+
+        &.ghost{
+            background: transparent;
+            border-color: #fff;
+            color: #fff;
+
+            &:hover{
+                background: $green;
+                border-color: $green;
+            }
+        }
+    }
+
+    .mentoria-cta{
+        display: flex;
+        flex-wrap: wrap;
+        gap: .75rem;
+        margin-top: 1.75rem;
+    }
+
+    // HERO
+    .mentoria-hero{
+        background: $dark;
+        color: #fff;
+        padding: 9rem 0 4.5rem;
+
+        .mentoria-wrap{
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        p{
+            font-size: 1.1rem;
+            color: $light-text;
+        }
+    }
+
+    .mentoria-brand{
+        font-weight: bold;
+        margin-bottom: 1.5rem;
+        color: $green;
+        text-transform: uppercase;
+        font-size: .9rem;
+        letter-spacing: .05em;
+    }
+
+    .mentoria-hero-title{
+        font-size: clamp(2.2rem, 6vw, 3.8rem);
+        margin-bottom: 1.25rem;
+    }
+
+    .mentoria-docs{
+        background: #fff;
+        color: $ink;
+        padding: 1.6rem 1.5rem;
+        border-top: 4px solid $green;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+
+        h3{
+            font-size: 1.3rem;
+            border-bottom: 2px dashed $line;
+            padding-bottom: .6rem;
+            margin-bottom: .4rem;
+        }
+
+        ul{
+            list-style: none;
+        }
+
+        li{
+            display: flex;
+            gap: .7rem;
+            padding: .55rem 0;
+            border-bottom: 1px dashed $line;
+            font-weight: 500;
+            font-size: .95rem;
+
+            &:last-child{
+                border: 0;
+            }
+
+            &::before{
+                content: "✓";
+                color: #fff;
+                background: $green;
+                width: 1.25rem;
+                height: 1.25rem;
+                border-radius: 50%;
+                font-size: .75rem;
+                display: grid;
+                place-items: center;
+                flex: none;
+                margin-top: .2rem;
+            }
+        }
+
+        small{
+            display: block;
+            margin-top: .9rem;
+            color: $muted;
+        }
+    }
+
+    // PARA QUEM É
+    .mentoria-who{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+
+        p{
+            color: $muted;
+        }
+    }
+
+    .mentoria-note{
+        border-left: 4px solid $green;
+        padding: .4rem 0 .4rem 1.1rem;
+    }
+
+    // COMO FUNCIONA
+    .mentoria-steps{
+        background: #fff;
+        border-block: 1px solid $line;
+    }
+
+    .mentoria-grid3{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem;
+        margin-top: 2rem;
+
+        div{
+            background: #f8f8f8;
+            border: 1px solid $line;
+            border-top: 4px solid $green;
+            padding: 1.4rem;
+        }
+
+        h3{
+            font-size: 1.25rem;
+            margin-bottom: .5rem;
+        }
+
+        p{
+            margin: 0;
+            color: $muted;
+            font-size: .95rem;
+        }
+    }
+
+    // 15 ETAPAS
+    .mentoria-route{
+        list-style: none;
+        counter-reset: etapa;
+        margin: 2rem 0 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 3rem;
+
+        li{
+            counter-increment: etapa;
+            position: relative;
+            padding: .85rem 0 .85rem 3.2rem;
+            border-bottom: 1px solid $line;
+
+            &::before{
+                content: counter(etapa);
+                position: absolute;
+                left: 0;
+                top: .6rem;
+                font-weight: 800;
+                font-size: 1.4rem;
+                color: $green;
+                width: 2.2rem;
+            }
+        }
+    }
+
+    // INCLUÍDO
+    .mentoria-bonus{
+        background: $darkest;
+        color: #fff;
+    }
+
+    .mentoria-grid4{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        margin-top: 2rem;
+
+        div{
+            background: $darker;
+            border: 1px solid $dark;
+            border-top: 4px solid $green;
+            padding: 1.2rem;
+        }
+
+        h3{
+            font-size: 1.15rem;
+            margin-bottom: .5rem;
+        }
+
+        p{
+            font-size: .95rem;
+            color: $light-text;
+            margin: 0;
+        }
+    }
+
+    // CTA FINAL
+    .mentoria-final{
+        text-align: center;
+
+        p{
+            margin-inline: auto;
+            color: $muted;
+        }
+
+        .mentoria-cta{
+            justify-content: center;
+        }
+    }
+
+    .mentoria-contact{
+        margin-top: 1.5rem;
+    }
+
+    @media(max-width: 860px){
+        .mentoria-hero .mentoria-wrap,
+        .mentoria-who,
+        .mentoria-route{
+            grid-template-columns: 1fr;
+        }
+
+        .mentoria-grid3{
+            grid-template-columns: 1fr;
+        }
+
+        .mentoria-grid4{
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .mentoria-block{
+            padding: 3.2rem 0;
+        }
+    }
+
+    @media(max-width: 520px){
+        .mentoria-grid4{
+            grid-template-columns: 1fr;
+        }
+
+        .mentoria-hero{
+            padding-top: 8rem;
+        }
+    }
+}

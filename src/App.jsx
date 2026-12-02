@@ -13,6 +13,7 @@ import { CardWhite } from "./components/CardWhite"
 import { CardBlue } from "./components/CardBlue"
 import { Button } from "./components/Button"
 import Footer from "./components/Footer"
+import Mentoria from "./components/Mentoria"
 import { Modal } from './components/Modal';
 import ScrollReveal from 'scrollreveal'
 
@@ -198,11 +199,13 @@ function App() {
           <hr/>
           <div className="infoTransition">
             <img src={comercioBlack} alt="Ícone de comércio"/>
-            <h2>+15 anos</h2>
-            <span>De autação em Comércio Exterior</span>
+            <h2>+20 anos</h2>
+            <span>De atuação em Comércio Exterior</span>
           </div>
           <hr/>
       </section>
+
+    <Mentoria/>
 
     <Footer/>
 
