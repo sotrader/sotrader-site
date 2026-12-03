@@ -62,7 +62,7 @@ function Mentoria({ full = false }) {
             <h2 className='mentoria-hero-title'>Sua primeira exportação, com acompanhamento individual.</h2>
             <p>Uma mentoria online feita sob medida para o seu produto: do preparo da empresa no RADAR até o câmbio fechado, com quem conduz exportações no dia a dia.</p>
             <div className='mentoria-cta'>
-              <a className='mentoria-btn' href={WHATSAPP_URL} target='_blank' rel='noreferrer'>Quero me candidatar</a>
+              <a className='mentoria-btn' href={WHATSAPP_URL} target='_blank' rel='noreferrer'>Quero saber mais como funciona</a>
               <a className='mentoria-btn ghost' href={full ? '#como-funciona' : '/mentoria'}>Como funciona</a>
             </div>
           </div>
@@ -137,7 +137,7 @@ function Mentoria({ full = false }) {
               <h2>Vamos conversar sobre o seu produto?</h2>
               <p>O atendimento é individual. Conte um pouco sobre a sua empresa e o mercado que você quer alcançar, e a equipe da Só Trader retorna com os próximos passos.</p>
               <div className='mentoria-cta'>
-                <a className='mentoria-btn' href={WHATSAPP_URL} target='_blank' rel='noreferrer'>Quero me candidatar</a>
+                <a className='mentoria-btn' href={WHATSAPP_URL} target='_blank' rel='noreferrer'>Quero saber mais como funciona</a>
               </div>
               <p className='mentoria-contact'>Diogo Só · +55 51 9 9990 3376 · <a href='mailto:suporte@sotrader.com.br'>suporte@sotrader.com.br</a></p>
             </div>
