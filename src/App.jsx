@@ -17,6 +17,8 @@ import Mentoria from "./components/Mentoria"
 import { Modal } from './components/Modal';
 import ScrollReveal from 'scrollreveal'
 
+const isMentoriaPage = window.location.pathname.replace(/\/$/, '') === '/mentoria'
+
 function App() {
   const [isOpen, setIsOpen] = useState(false);
   const [modalInfos, setModalInfos] = useState({});
@@ -76,6 +78,20 @@ function App() {
 
 
   },[])
+
+  if (isMentoriaPage) {
+    document.title = 'Mentoria de Exportação | Só Trader'
+
+    return (
+      <>
+        <NavBar/>
+        <main>
+          <Mentoria full/>
+          <Footer/>
+        </main>
+      </>
+    )
+  }
 
   return (
     <>

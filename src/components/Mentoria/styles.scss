@@ -41,6 +41,10 @@ $line: #dcdcdc;
         padding: 4.5rem 0;
     }
 
+    #como-funciona{
+        scroll-margin-top: 6rem;
+    }
+
     .mentoria-btn{
         display: inline-block;
         background: $green;
@@ -49,6 +53,9 @@ $line: #dcdcdc;
         text-decoration: none;
         text-transform: uppercase;
         font-size: .9rem;
+        font-family: inherit;
+        line-height: inherit;
+        cursor: pointer;
         padding: .95rem 1.6rem;
         border: 1px solid $green;
         transition: .2s ease-in-out;

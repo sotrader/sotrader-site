@@ -12,18 +12,18 @@ function NavBar() {
 
   return (
     <header className={active ? 'header-open' : ''}>
-       <a href='#top'><img src={logo} alt='Logo SoTrader' className={active ? 'img-open' : ''}/></a> 
+       <a href='/#top'><img src={logo} alt='Logo SoTrader' className={active ? 'img-open' : ''}/></a> 
             <>
             <nav className={active ? 'nav-open' : ''}>
             <ul className={active ? 'nav-open' : ''}>
-               <li onClick={()=> setMode(false)}><a href='#top'>Home</a></li>
+               <li onClick={()=> setMode(false)}><a href='/#top'>Home</a></li>
                <hr/>
                <li onClick={()=> setMode(false)}><a href={
-                   window.innerWidth > 780 ? '#serviços' : '#Serviços'
+                   window.innerWidth > 780 ? '/#serviços' : '/#Serviços'
                }>
                    Serviços</a></li>
                <hr/>
-               <li onClick={()=> setMode(false)}><a href='#mentoria'>Mentoria</a></li>
+               <li onClick={()=> setMode(false)}><a href='/#mentoria'>Mentoria</a></li>
                <hr/>
                <li onClick={()=> setMode(false)}><a href='#contato'>Contato</a></li>
             </ul>
